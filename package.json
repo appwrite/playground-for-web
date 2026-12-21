@@ -21,7 +21,7 @@
   },
   "homepage": "https://github.com/appwrite/playground-for-js#readme",
   "dependencies": {
-    "appwrite": "^16.0.0",
+    "appwrite": "^30.0.0",
     "express": "^5.0.0",
     "node-appwrite": "33.0.0"
   }

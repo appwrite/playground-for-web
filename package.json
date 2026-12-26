@@ -23,6 +23,6 @@
   "dependencies": {
     "appwrite": "^16.0.0",
     "express": "^5.0.0",
-    "node-appwrite": "33.0.0"
+    "node-appwrite": "33.1.0"
   }
 }
